@@ -1,70 +1,61 @@
 [
   {
-    "no": "1",
     "slang": "Gabut",
     "arti": "Tidak ada kerjaan, bosan, bengong",
     "asal": "Bahasa gaul populer",
-    "contoh": "Daripada gabut di rumah, mending kita ngopi.",
+    "contoh": "Gabut betul eh hari ini, main ml kali yaa",
     "gimmickType": "NONE"
   },
   {
-    "no": "2",
     "slang": "Mager",
     "arti": "Malas gerak",
     "asal": "Akronim / gaul",
-    "contoh": "Hari ini mager banget mau keluar kos.",
+    "contoh": "Laper banget eh, tapi mager keluar.",
     "gimmickType": "NONE"
   },
   {
-    "no": "3",
     "slang": "Baper",
     "arti": "Terbawa perasaan",
     "asal": "Bahasa gaul populer",
-    "contoh": "Dikasih perhatian dikit aja langsung baper.",
+    "contoh": "Canda aja tadi, jangan baper yaa.",
     "gimmickType": "NONE"
   },
   {
-    "no": "4",
     "slang": "Ghosting",
     "arti": "Menghilang",
     "asal": "Bahasa Inggris / medsos",
-    "contoh": "Kemarin chat lancar, eh besoknya malah ghosting.",
+    "contoh": "Aku di ghosting sama kating eh, padahal mau asis.",
     "gimmickType": "NONE"
   },
   {
-    "no": "5",
     "slang": "Cringe",
     "arti": "Merasa malu atau geli sendiri melihat sesuatu",
     "asal": "Bahasa Inggris / medsos",
-    "contoh": "Nonton video lama sendiri tuh rasanya cringe banget.",
+    "contoh": "Kamu sudah liat ga videonya? Cringe bangettt.",
     "gimmickType": "NONE"
   },
   {
-    "no": "6",
     "slang": "Sabi",
     "arti": "Bisa (kebalikan dari bisa yang dibalik)",
     "asal": "Bahasa walikan / gaul",
-    "contoh": "Besok jam sembilan sabi banget kalau ketemu.",
+    "contoh": "Mau nongkrong ga nanti malam? Sabi kalii.",
     "gimmickType": "NONE"
   },
   {
-    "no": "7",
     "slang": "Kuy",
     "arti": "Yuk / ayo (dari yuk dibalik)",
     "asal": "Bahasa walikan / gaul",
-    "contoh": "Kuy lah makan siang di tempat biasa.",
+    "contoh": "Kuy makan di AlBaik.",
     "gimmickType": "NONE"
   },
   {
-    "no": "8",
     "slang": "Japri",
     "arti": "Jalur pribadi (chat langsung/DM)",
     "asal": "Akronim / gaul",
-    "contoh": "Nanti detailnya aku japri aja ya.",
+    "contoh": "Kalau mau tau detailnya, japri aku aja.",
     "gimmickType": "NONE"
   },
   {
-    "no": "9",
     "slang": "Woles",
     "arti": "Santai",
     "asal": "Bahasa walikan / gaul (kebalikan dari selow)",
@@ -72,35 +63,31 @@
     "gimmickType": "NONE"
   },
   {
-    "no": "10",
     "slang": "Gercep",
     "arti": "Gerak cepat",
     "asal": "Akronim / gaul",
-    "contoh": "Tiket konsernya udah buka, ayo gercep!",
+    "contoh": "Wehh mau telat ini, gercep bah!",
     "gimmickType": "NONE"
   },
   {
-    "no": "11",
     "slang": "Kepo",
     "arti": "Ingin tahu urusan orang lain secara detail",
     "asal": "Bahasa Hokkien / gaul",
-    "contoh": "Jangan kepo deh, itu urusan pribadi dia.",
+    "contoh": "Apasih! lo kepoo, mau tau betull.",
     "gimmickType": "NONE"
   },
   {
-    "no": "12",
     "slang": "Mantul",
     "arti": "Mantap betul",
     "asal": "Akronim / gaul",
-    "contoh": "Masakan ibumu memang mantul abis.",
+    "contoh": "Makanan di AlBaik mantul betul.",
     "gimmickType": "NONE"
   },
   {
-    "no": "13",
     "slang": "Red flag",
     "arti": "Tanda bahaya atau sifat toksik dalam hubungan/situasi",
     "asal": "Bahasa Inggris / medsos",
-    "contoh": "Suka marah-marah gak jelas itu termasuk red flag.",
+    "contoh": "Fandi itu orangnya red flag bangett, dia suka bicarain orang dibelakang.",
     "gimmickType": "NONE"
   },
   {
